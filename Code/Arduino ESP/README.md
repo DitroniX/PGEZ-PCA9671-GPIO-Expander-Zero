@@ -1,3 +1,21 @@
+<!-- ditronix-code-index -->
+## Example index
+
+Open the selected sketch from its own folder in Arduino IDE. Use the board, libraries and serial settings specified in the sketch or its own README, then select the board and port before uploading.
+
+| Folder | Contents |
+| --- | --- |
+| [EPZ PGEZ PCA9671 Test GPIO 0x10](EPZ_PGEZ_PCA9671_Test_GPIO_0x10/) | Arduino sketches. |
+| [I2C Port Scanner Test](I2C_Port_Scanner_Test/) | Arduino sketches. |
+| [PCA9671 CS1 Test](PCA9671_CS1_Test/) | Arduino sketches. |
+| [PCA9671 Test](PCA9671_Test/) | Arduino sketches. |
+| [PCA9671 Test Cycle](PCA9671_Test_Cycle/) | Arduino sketches. |
+| [PCA9671 Test GPIO](PCA9671_Test_GPIO/) | Arduino sketches. |
+| [PCA9671 Test Read](PCA9671_Test_Read/) | Arduino sketches. |
+| [PCA9671 Test States](PCA9671_Test_States/) | Arduino sketches. |
+| [RGB LED Test](RGB_LED_Test/) | Arduino sketches. |
+<!-- /ditronix-code-index -->
+
 **PGEZ PCA9671 GPIO Expander Zero**
 
 ------------
@@ -54,4 +72,3 @@ Electronics Engineer | Software Developer | R&D Support | RF Engineering | Produ
 Life is one long exciting learning curve, help others by setting the seed to knowledge.
 
 ![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
-
