@@ -3,10 +3,12 @@
 
 Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
 
-| Folder | Contents |
+### Getting started
+
+| Example or folder | What it provides |
 | --- | --- |
-| [Arduino ESP](Arduino%20ESP/) | Arduino sketches (9 entry files). |
-| [Raspberry Pi Python](Raspberry%20Python/) | Supporting files and documentation. |
+| [Arduino ESP](Arduino%20ESP/) | Standalone Arduino sketches. Open a sketch from its own folder and follow its board and library settings. |
+| [Raspberry Pi Python](Raspberry%20Python/) | Python examples for the Raspberry Pi host interface and peripheral tests. |
 <!-- /ditronix-code-index -->
 
 **PGEZ PCA9671 GPIO Expander Zero**

@@ -3,17 +3,19 @@
 
 Open the selected sketch from its own folder in Arduino IDE. Use the board, libraries and serial settings specified in the sketch or its own README, then select the board and port before uploading.
 
-| Folder | Contents |
+### Inputs, outputs and I²C peripherals
+
+| Example or folder | What it provides |
 | --- | --- |
-| [EPZ PGEZ PCA9671 Test GPIO 0x10](EPZ_PGEZ_PCA9671_Test_GPIO_0x10/) | Arduino sketches. |
-| [I2C Port Scanner Test](I2C_Port_Scanner_Test/) | Arduino sketches. |
-| [PCA9671 CS1 Test](PCA9671_CS1_Test/) | Arduino sketches. |
-| [PCA9671 Test](PCA9671_Test/) | Arduino sketches. |
-| [PCA9671 Test Cycle](PCA9671_Test_Cycle/) | Arduino sketches. |
-| [PCA9671 Test GPIO](PCA9671_Test_GPIO/) | Arduino sketches. |
-| [PCA9671 Test Read](PCA9671_Test_Read/) | Arduino sketches. |
-| [PCA9671 Test States](PCA9671_Test_States/) | Arduino sketches. |
-| [RGB LED Test](RGB_LED_Test/) | Arduino sketches. |
+| [EPZ PGEZ PCA9671 Test GPIO 0x10](EPZ_PGEZ_PCA9671_Test_GPIO_0x10/) | Exercise GPIO through the I²C expander. |
+| [I2C Port Scanner Test](I2C_Port_Scanner_Test/) | List addresses that acknowledge on the I²C bus. |
+| [PCA9671 CS1 Test](PCA9671_CS1_Test/) | Exercise the PCA9671 with the CS1 example configuration. |
+| [PCA9671 Test](PCA9671_Test/) | Exercise GPIO through the I²C expander. |
+| [PCA9671 Test Cycle](PCA9671_Test_Cycle/) | Cycle GPIO expander outputs and observe the expected states. |
+| [PCA9671 Test GPIO](PCA9671_Test_GPIO/) | Exercise GPIO through the I²C expander. |
+| [PCA9671 Test Read](PCA9671_Test_Read/) | Read and report GPIO expander input states. |
+| [PCA9671 Test States](PCA9671_Test_States/) | Check the reported PCA9671 GPIO states. |
+| [RGB LED Test](RGB_LED_Test/) | Exercise the addressable RGB LED output. |
 <!-- /ditronix-code-index -->
 
 **PGEZ PCA9671 GPIO Expander Zero**
