@@ -1,48 +1,57 @@
+# PGEZ datasheets and design information
+
+<!-- ditronix-resource-guide -->
+
+Hardware reference files, component documents and design graphics available in this folder.
+
+[PGEZ documentation](https://ditronix.github.io/projects/pgez/) · [Certification](../Certification/README.md)
+
+## Schematics and system overviews (PDF)
+
+- [PGEZ PCA9671 GPIO Expander Zero 1.2504.103 Schematic](PGEZ%20PCA9671%20GPIO%20Expander%20Zero%201.2504.103%20Schematic.pdf)
+
+## Datasheets, manuals and reference PDFs
+
+- [PCA9671 Datasheet](PCA9671%20Datasheet.pdf)
+- [PGEZ PCA9671 GPIO Expander Zero Overview](PGEZ%20PCA9671%20GPIO%20Expander%20Zero%20Overview.pdf)
+
+## Board graphics and illustrations
+
+- [Angled Triple Head Pins](Angled%20Triple%20Head%20Pins.jpg)
+- [ESPuno Pi Zero with PGEZ PCA9671 Port Expander](ESPuno%20Pi%20Zero%20with%20PGEZ%20PCA9671%20Port%20Expander.jpg)
+- [Grove Cables](Grove%20Cables.png)
+- [PCA9671 Addressing DIL Switch Settings](PCA9671%20Addressing%20DIL%20Switch%20Settings.jpg)
+- [PGEZ Boards](PGEZ%20Boards.jpg)
+- [PGEZ on ESPUno Pi Zero Stacked with Straight and Angled GPIO Pin Headers](PGEZ%20on%20ESPUno%20Pi%20Zero%20Stacked%20with%20Straight%20and%20Angled%20GPIO%20Pin%20Headers.jpg)
+- [PGEZ on ESPuno Pi Zero](PGEZ%20on%20ESPuno%20Pi%20Zero.jpg)
+- [PGEZ PCA9671 GPIO Expander DIP Switches](PGEZ%20PCA9671%20GPIO%20Expander%20DIP%20Switches.jpg)
+- [PGEZ PCA9671 GPIO Expander Zero 1.2503.101 Btm](PGEZ%20PCA9671%20GPIO%20Expander%20Zero%201.2503.101%20Btm.png)
+- [PGEZ PCA9671 GPIO Expander Zero 1.2503.101 Top](PGEZ%20PCA9671%20GPIO%20Expander%20Zero%201.2503.101%20Top.png)
+- [PGEZ PCA9671 GPIO Expander Zero 1.2504.103 Btm](PGEZ%20PCA9671%20GPIO%20Expander%20Zero%201.2504.103%20Btm.jpg)
+- [PGEZ PCA9671 GPIO Expander Zero 1.2504.103 Schematic](PGEZ%20PCA9671%20GPIO%20Expander%20Zero%201.2504.103%20Schematic.png)
+- [PGEZ PCA9671 GPIO Expander Zero 1.2504.103 Top](PGEZ%20PCA9671%20GPIO%20Expander%20Zero%201.2504.103%20Top.jpg)
+- [PGEZ PCA9671 GPIO Expander Zero GPIO Voltage Select](PGEZ%20PCA9671%20GPIO%20Expander%20Zero%20GPIO%20Voltage%20Select.jpg)
+- [PGEZ PCA9671 GPIO Expander Zero Overview](PGEZ%20PCA9671%20GPIO%20Expander%20Zero%20Overview.png)
+- [PGEZ PCA9671 GPIO Expander Zero PROTO](PGEZ%20PCA9671%20GPIO%20Expander%20Zero%20PROTO.jpg)
+- [PGEZ PCA9671 GPIO Expander Zero Reset](PGEZ%20PCA9671%20GPIO%20Expander%20Zero%20Reset.jpg)
+- [PGEZ PCA9671 GPIO Expander Zero Status LEDs](PGEZ%20PCA9671%20GPIO%20Expander%20Zero%20Status%20LEDs.jpg)
+- [PGEZ PCA9671 GPIO Expander Zero](PGEZ%20PCA9671%20GPIO%20Expander%20Zero.png)
+- [PGEZ STEM Kit](PGEZ%20STEM%20Kit.jpg)
+- [PGEZ with Angled GPIO Pin Header Top](PGEZ%20with%20Angled%20GPIO%20Pin%20Header%20Top.jpg)
+- [PGEZ with Angled GPIO Pin Header](PGEZ%20with%20Angled%20GPIO%20Pin%20Header.jpg)
+- [PGEZ with Straight and Angled GPIO Pin Headers](PGEZ%20with%20Straight%20and%20Angled%20GPIO%20Pin%20Headers.jpg)
+- [PGEZ with Straight GPIO Pin Header Sideon](PGEZ%20with%20Straight%20GPIO%20Pin%20Header%20Sideon.jpg)
+- [PGEZ with Straight GPIO Pin Header](PGEZ%20with%20Straight%20GPIO%20Pin%20Header.jpg)
+- [Stacking Headers with Standoff Fixings](Stacking%20Headers%20with%20Standoff%20Fixings.jpg)
+
+## Repository notes
+
 **PGEZ PCA9671 GPIO Expander Zero**
 
 ------------
 
 This folder contains applicable datasheets and design information.
 
+---
 
-
-
-## **Further Information**
-
-Additional information, and other technical details on this project, may be found in the related repository pages.
-
-**Repository Folders**
-
- - **Code** *(Code examples for Arduino  IDE, Raspberry Pi and PlatformIO)*
- -  **Datasheets and Information** *(Component Datasheets, Schematics, Board Layouts, Photos, Technical Documentation)*
- - **Certification** *(Related Repository Project or Part, Certification Information)*
-
-**Repository Tabs**
-
- - **Wiki** *(Related Repository Wiki pages and Technical User Information)*
- - **Discussions** *(Related Repository User Discussion Forum)*
- - **Issues** *(Related Repository Technical Issues and Fixes)*
-
-***
-
-We value our Customers, Users of our designs and STEM Communities, all over the World . Should you have any other questions, or feedback to share to others, please feel free to:
-
-* Visit the related [Project](https://github.com/DitroniX?tab=repositories) *plus the related* **Discussions** and **Wiki** Pages.  See tab in each separate repository.
-* **Project Community Information** can be found at https://www.hackster.io/DitroniX
-* [DitroniX.net Website - Contact Us](https://ditronix.net/contact/)
-* **Twitter**: [https://twitter.com/DitroniX](https://twitter.com/DitroniX)
-* [Supporting the STEM Projects - BuyMeACoffee](https://www.buymeacoffee.com/DitroniX)
-*  **LinkedIN**: [https://www.linkedin.com/in/g8puo/](https://www.linkedin.com/in/g8puo/)
-
-***Dave Williams, Maidstone, UK.***
-
-Electronics Engineer | Software Developer | R&D Support | RF Engineering | Product Certification and Testing | STEM Ambassador
-
-## STEM
-
-**Supporting [STEM Learning](https://www.stem.org.uk/)**
-
-Life is one long exciting learning curve, help others by setting the seed to knowledge.
-
-![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
-
+DitroniX · STEM technology for the community · PGEZ
