@@ -1,7 +1,7 @@
 <!-- ditronix-code-index -->
 ## Example index
 
-Open the selected sketch from its own folder in Arduino IDE. Use the board, libraries and serial settings specified in the sketch or its own README, then select the board and port before uploading.
+**Arduino IDE board** · Select **ESP32C3 Dev Module** under **Tools → Board → ESP32 Arduino**. Open the example sketch and select the connected port.
 
 ### Inputs, outputs and I²C peripherals
 
@@ -29,7 +29,6 @@ This folder contains Example Source Code.
   PlatformIO code will automatically load required libraries and configure board.   See platformio.ini for information,
 
   Remember!  If ESP32-C3 based:
-  - Set the BOARD to ESP32-C3 DEV MODULE (or similar).
   - You may set the BAUD rate to 921600 to speed up flashing.
   - The SDK does NOT need external power to flash and will take Power from the USB 5V.
   
