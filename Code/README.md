@@ -75,3 +75,6 @@ Code/
 ├── Raspberry Python/
 ```
 
+## Reference documents
+
+- [Board devices and functions](https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/wiki/Board-Devices-and-Functions)
