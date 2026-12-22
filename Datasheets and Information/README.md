@@ -1,14 +1,20 @@
 # PGEZ datasheets and design information
 
+<!-- schematic-pdf-table:start -->
+## Schematic PDF downloads
+
+The colour PDF helps distinguish signals and connections when viewing the schematic on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and always use the drawing revision that matches your board.
+
+| Board revision | Colour PDF | BK (black) PDF |
+| --- | --- | --- |
+| 1.2504.103 | [Colour](PGEZ%20PCA9671%20GPIO%20Expander%20Zero%201.2504.103%20Schematic.pdf) | Not Available |
+<!-- schematic-pdf-table:end -->
+
 <!-- ditronix-resource-guide -->
 
 Hardware reference files, component documents and design graphics available in this folder.
 
 [PGEZ documentation](https://ditronix.github.io/projects/pgez/) · [Certification](../Certification/README.md)
-
-## Schematics and system overviews (PDF)
-
-- [PGEZ PCA9671 GPIO Expander Zero 1.2504.103 Schematic](PGEZ%20PCA9671%20GPIO%20Expander%20Zero%201.2504.103%20Schematic.pdf)
 
 ## Datasheets, manuals and reference PDFs
 
@@ -28,7 +34,6 @@ Hardware reference files, component documents and design graphics available in t
 - [PGEZ PCA9671 GPIO Expander Zero 1.2503.101 Btm](PGEZ%20PCA9671%20GPIO%20Expander%20Zero%201.2503.101%20Btm.png)
 - [PGEZ PCA9671 GPIO Expander Zero 1.2503.101 Top](PGEZ%20PCA9671%20GPIO%20Expander%20Zero%201.2503.101%20Top.png)
 - [PGEZ PCA9671 GPIO Expander Zero 1.2504.103 Btm](PGEZ%20PCA9671%20GPIO%20Expander%20Zero%201.2504.103%20Btm.jpg)
-- [PGEZ PCA9671 GPIO Expander Zero 1.2504.103 Schematic](PGEZ%20PCA9671%20GPIO%20Expander%20Zero%201.2504.103%20Schematic.png)
 - [PGEZ PCA9671 GPIO Expander Zero 1.2504.103 Top](PGEZ%20PCA9671%20GPIO%20Expander%20Zero%201.2504.103%20Top.jpg)
 - [PGEZ PCA9671 GPIO Expander Zero GPIO Voltage Select](PGEZ%20PCA9671%20GPIO%20Expander%20Zero%20GPIO%20Voltage%20Select.jpg)
 - [PGEZ PCA9671 GPIO Expander Zero Overview](PGEZ%20PCA9671%20GPIO%20Expander%20Zero%20Overview.png)
