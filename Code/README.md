@@ -10,7 +10,7 @@ Use this folder to explore the code and firmware for **PGEZ**. The available fol
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/pgez/) · [Board devices](https://docs.ditronix.net/projects/pgez/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/pgez/Schematic-Diagrams) · [Discussions](https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/discussions)
+[Project overview](https://docs.ditronix.net/projects/pgez/) · [Board devices](https://docs.ditronix.net/projects/pgez/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/pgez/Schematic-Diagrams) · [Board updates](https://docs.ditronix.net/projects/pgez/Updates) · [Discussions](https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/discussions)
 <!-- /ditronix-guide-links -->
 
 ### Getting started

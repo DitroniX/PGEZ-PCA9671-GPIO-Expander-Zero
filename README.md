@@ -3,7 +3,7 @@
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/pgez/) · [Code docs](https://docs.ditronix.net/code/PGEZ-PCA9671-GPIO-Expander-Zero/) · [Board devices](https://docs.ditronix.net/projects/pgez/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/pgez/Schematic-Diagrams) · [Discussions](https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/discussions)
+[Project overview](https://docs.ditronix.net/projects/pgez/) · [Code docs](https://docs.ditronix.net/code/PGEZ-PCA9671-GPIO-Expander-Zero/) · [Board devices](https://docs.ditronix.net/projects/pgez/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/pgez/Schematic-Diagrams) · [Board updates](https://docs.ditronix.net/projects/pgez/Updates) · [Discussions](https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/discussions)
 <!-- /ditronix-guide-links -->
 
 ## NEW For June 2025!  Now Available on [eBay](https://www.ebay.co.uk/sch/i.html?_saslop=1&_ssn=ditronixuk&_dmd=2)
